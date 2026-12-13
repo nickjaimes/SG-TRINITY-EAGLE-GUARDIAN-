@@ -126,3 +126,22 @@ Safeway Guardian · Saitama, Japan · 2025
 Powered by ChatGPT
 
 
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `4️⃣ .gitignore`
+2. `docs/`
+   - `ARCHITECTURE_OVERVIEW.md (short skeleton)`
+   - `📄 1. TRINITY_DESIGN.md`
+   - `📄 2. `EAGLE_EYE_DESIGN.md``
+   - `SG_OS_INTEGRATION_BLUEPRINT.md Integration of TRINITY AI & EAGLE EYE into SG Core, Quantum & Stallion OS`
+   - `📄 3. `INTEGRATION_GUIDE.md`
+3. `eagle_eye/`
+   - `README.md`
+4. `examples/`
+   - `basic_integration_demo.py`
+5. `trinity_ai/`
+   - `Activation Workflow Script`
+   - `README.md`
